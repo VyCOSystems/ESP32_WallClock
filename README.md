@@ -30,3 +30,5 @@ Change these at the top of `src/main.cpp`:
 
 ## Projecting onto a wall
 A lens makes the image bigger by about *distance to wall ÷ focal length*. For a wall 1.5–2 m away, a lens with a focal length of about 100 mm gives digits roughly 15 cm tall. Put the lens about one focal length in front of the display, then move it slightly until the digits are sharp. Use a wider lens for a brighter image, and work in a dark room.
+
+For a lens, you can use a magnifying glass.
